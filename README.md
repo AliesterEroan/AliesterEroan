@@ -42,7 +42,7 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 </td><td align="center" colspan="2" valign="top">
 
-<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=false&count_private=false&layout=compact&card_width=370" height="170" alt="Top Languages">
+<div align="center"><img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=false&count_private=false&layout=compact&card_width=370" height="170" alt="Top Languages"></div>
 
 </td><td align="center" valign="top">
 
