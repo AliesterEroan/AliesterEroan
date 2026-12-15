@@ -22,7 +22,6 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 
 <table border="1" cellspacing="0" cellpadding="0" width="100%">
-<tr><td width="25%"></td><td width="25%"></td><td width="25%"></td><td width="25%"></td></tr>
 <tr><td align="center" colspan="4">
 
 <img src="assets/rows/stats-title.png" width="100%" alt="github stats">
