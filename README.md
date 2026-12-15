@@ -25,11 +25,9 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 </td><td align="center" width="45%">
 
-<img src="assets/cats/walk.gif" width="140" alt="Pixel cat walking">
-
 the cats run this place. i just feed them commits and they let me stay.
 
-<img src="assets/cats/sleep.gif" width="130" alt="Pixel cat sleeping">
+<img src="assets/cats/walk.gif" width="140" alt="Pixel cat walking">
 
 </td></tr></table>
 
@@ -38,6 +36,10 @@ the cats run this place. i just feed them commits and they let me stay.
 <img src="https://github-readme-stats-one-bice.vercel.app/api?username=AliesterEroan&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=false" height="150" alt="GitHub Stats"> <img src="https://streak-stats.demolab.com/?user=AliesterEroan&theme=midnight-purple&hide_border=false" height="150" alt="GitHub Streak">
 
 <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&theme=midnight-purple&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages">
+
+<img src="assets/cat-scene.gif" width="72%" alt="Cozy pixel cat reading by a sunny window">
+
+<img src="assets/cats/sleep.gif" width="110" alt="Pixel cat sleeping">
 
 <img src="dist/github-snake-dark.svg" width="100%" alt="Contribution snake">
 
