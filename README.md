@@ -1,5 +1,7 @@
 <div align="center">
 
+<table bgcolor="#FFF6EA" width="100%"><tr><td align="center">
+
 # hey there <img src="assets/cats/paw.svg" width="30" style="vertical-align:-4px" alt=""> welcome in, make yourself at home
 
 <img src="assets/banner.gif" width="100%" alt="AliesterEroan - cozy pixel cat room banner">
@@ -33,7 +35,7 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 </td></tr><tr><td align="center" colspan="2">
 
-<img src="dist/github-snake-dark.svg" width="100%" alt="Contribution snake">
+<picture><source media="(prefers-color-scheme: dark)" srcset="dist/github-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="dist/github-snake.svg"><img src="dist/github-snake.svg" width="100%" alt="Contribution snake"></picture>
 
 </td></tr></table>
 
@@ -62,5 +64,7 @@ the cats run this place. i just feed them commits and they let me stay.
 thanks for stopping by <img src="assets/socials/heart.svg" width="16" style="vertical-align:-3px" alt=""> mind the cats.
 
 <img src="assets/cat-scene.gif" width="100%" alt="Cozy pixel cat reading by a sunny window">
+
+</td></tr></table>
 
 </div>
