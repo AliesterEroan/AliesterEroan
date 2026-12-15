@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&fontSize=52&fontColor=fff&text=AliesterEroan&fontAlignY=38&desc=plc%20programmer%20by%20day%2C%20cat%20staff%20manager%20by%20night&descAlignY=62&descAlign=50&animation=twinkling" width="100%" alt="AliesterEroan banner">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=2000&color=F9A8D4&center=true&vCenter=true&repeat=true&width=640&lines=hey%2C+i%27m+aliester+%E2%80%94+welcome+to+my+corner+of+the+internet;plc+programmer+by+day%2C+game+modder+by+night;57+repos+deep+%E2%80%94+about+36+of+them+locked+away;esp32+enjoyer+%E2%80%94+raspberry+pi+enthusiast;ladder+logic%2C+function+blocks%2C+structured+text+%E2%80%94+yes%2C+all+three;machines+that+talk%2C+dashboards+that+glance%2C+ML+that+predicts;if+it+blinks%2C+beeps+or+moves+%E2%80%94+i+probably+built+it;powered+by+quiet+hours+and+stubborn+ideas;built+a+desktop+pet+so+the+real+ones+judge+me+less)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=2000&color=F9A8D4&center=true&vCenter=true&repeat=true&width=640&lines=welcome+in+%E2%80%94+tea%27s+on+the+desk+and+the+cats+are+asleep;plc+programmer+by+day%2C+night+owl+by+choice;57+repos+and+counting+%28most+of+them+half-finished%29;esp32s+on+the+bench%2C+raspberry+pis+on+the+shelf;ladder+logic+for+factories%2C+python+for+everything+else;game+mods%2C+tiny+tools%2C+dashboards+that+actually+work;caturday+energy+%E2%80%94+every+day;if+it+works%2C+ship+it.+if+it+breaks%2C+pet+the+cat.)](https://git.io/typing-svg)
 
 <table><tr><td align="center" width="55%">
 
@@ -12,20 +12,20 @@
 
 </td><td align="center" width="45%">
 
-<img src="assets/cats/walk.gif" width="140" alt="Pixel cat walking">
+<img src="assets/cats/walk.gif" width="130" alt="Pixel cat walking">
 
 the cats run this place. i just feed them commits and they let me stay.
 
-<img src="assets/cats/stretch.gif" width="110" alt="Pixel cat stretching">
-<img src="assets/cats/sleep.gif" width="110" alt="Pixel cat sleeping">
+<img src="assets/cats/watch.gif" width="120" alt="Pixel cat watching">
+<img src="assets/cats/sleep.gif" width="120" alt="Pixel cat sleeping">
 
 </td></tr></table>
 
 <table><tr><td align="center" width="45%">
 
-<img src="assets/cats/sit.gif" width="110" alt="Pixel cat sitting">
+<img src="assets/cats/sit.gif" width="120" alt="Pixel cat sitting">
 
-i am Aliester, a PLC programmer from Tunisia.
+i am Aliester, a PLC programmer from Tunisia.<br>
 i write ladder logic, function blocks and structured text for real machines, then spend my nights on tiny boards, factory dashboards, machine learning, game mods and little apps nobody asked for.
 
 </td><td align="center" width="55%">
@@ -42,13 +42,13 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 <img src="dist/github-snake-dark.svg" width="100%" alt="Contribution snake">
 
-<a href="https://github.com/AliesterEroan"><img src="assets/socials/github.svg" width="24" height="24" alt="GitHub"></a>
-<a href="https://x.com/AliesterEroan"><img src="assets/socials/x.svg" width="24" height="24" alt="X / Twitter"></a>
-<a href="https://discord.com/users/423778703471017995"><img src="assets/socials/discord.svg" width="24" height="24" alt="Discord"></a>
-<a href="https://linkedin.com/in/mohamed-mostfa-benabouda-513a25254"><img src="assets/socials/linkedin.svg" width="24" height="24" alt="LinkedIn"></a>
-<a href="https://instagram.com/saadaoui_mostfa"><img src="assets/socials/instagram.svg" width="24" height="24" alt="Instagram"></a>
+<a href="https://github.com/AliesterEroan"><img src="assets/socials/github.svg" width="24" height="24" alt="GitHub"></a> &nbsp;&nbsp;
+<a href="https://x.com/AliesterEroan"><img src="assets/socials/x.svg" width="24" height="24" alt="X / Twitter"></a> &nbsp;&nbsp;
+<a href="https://discord.com/users/423778703471017995"><img src="assets/socials/discord.svg" width="24" height="24" alt="Discord"></a> &nbsp;&nbsp;
+<a href="https://linkedin.com/in/mohamed-mostfa-benabouda-513a25254"><img src="assets/socials/linkedin.svg" width="24" height="24" alt="LinkedIn"></a> &nbsp;&nbsp;
+<a href="https://instagram.com/saadaoui_mostfa"><img src="assets/socials/instagram.svg" width="24" height="24" alt="Instagram"></a> &nbsp;&nbsp;
 <a href="mailto:mostfa.saadaoui@gmail.com"><img src="assets/socials/mail.svg" width="24" height="24" alt="Email"></a>
 
-thanks for stopping by <img src="assets/socials/heart.svg" width="18" align="center" alt=""> mind the cats.
+thanks for stopping by <img src="assets/socials/heart.svg" width="18" style="vertical-align:middle" alt=""> mind the cats.
 
 </div>
