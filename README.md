@@ -8,7 +8,7 @@
 
 <table><tr><td align="center" width="45%">
 
-<img src="assets/cats/sit.gif" width="120" alt="Pixel cat sitting">
+<img src="assets/cats/sit.gif" height="120" style="width:auto;max-width:100%" alt="Pixel cat sitting">
 
 i am Aliester, a PLC programmer from Tunisia.<br>
 i write ladder logic, function blocks and structured text for real machines, then spend my nights on tiny boards, factory dashboards, machine learning, game mods and little apps nobody asked for.
@@ -20,11 +20,14 @@ i write ladder logic, function blocks and structured text for real machines, the
 </td></tr></table>
 
 
+
 ### github stats <img src="assets/cats/stats-cat.png" width="30" style="vertical-align:middle" alt="">
 
 <img src="https://github-readme-stats-one-bice.vercel.app/api?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=true&count_private=false" height="150" alt="GitHub Stats"> <img src="https://streak-stats.demolab.com/?user=AliesterEroan&background=FFF6EA&stroke=D9B48A&ring=C97B3F&fire=E8A87C&currStreakNum=4A3220&sideNums=4A3220&currStreakLabel=8A5A3B&sideLabels=8A5A3B&dates=8A5A3B&hide_border=false" height="150" alt="GitHub Streak">
 
 <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages">
+
+<img src="dist/github-snake-dark.svg" width="100%" alt="Contribution snake">
 
 <table><tr><td align="center" width="55%">
 
@@ -34,13 +37,12 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 the cats run this place. i just feed them commits and they let me stay.
 
-<img src="assets/cats/walk.gif" width="140" alt="Pixel cat walking">
+<img src="assets/cats/walk.gif" height="140" style="width:auto;max-width:100%" alt="Pixel cat walking">
 
 </td></tr></table>
 
-<img src="dist/github-snake-dark.svg" width="100%" alt="Contribution snake">
 
-<img src="assets/cats/sleep.gif" width="110" alt="Pixel cat sleeping">
+<img src="assets/cats/sleep.gif" height="110" style="width:auto;max-width:100%" alt="Pixel cat sleeping">
 
 <a href="https://github.com/AliesterEroan"><img src="assets/socials/github.svg" width="24" height="24" alt="GitHub"></a> &nbsp;&nbsp;
 <a href="https://x.com/AliesterEroan"><img src="assets/socials/x.svg" width="24" height="24" alt="X / Twitter"></a> &nbsp;&nbsp;
