@@ -22,9 +22,9 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 ### github stats <img src="assets/cats/stats-cat.png" width="30" style="vertical-align:middle" alt="">
 
-<img src="https://github-readme-stats-one-bice.vercel.app/api?username=AliesterEroan&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=false" height="150" alt="GitHub Stats"> <img src="https://streak-stats.demolab.com/?user=AliesterEroan&theme=midnight-purple&hide_border=false" height="150" alt="GitHub Streak">
+<img src="https://github-readme-stats-one-bice.vercel.app/api?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=true&count_private=false" height="150" alt="GitHub Stats"> <img src="https://streak-stats.demolab.com/?user=AliesterEroan&theme=midnight-purple&hide_border=false" height="150" alt="GitHub Streak">
 
-<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&theme=midnight-purple&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages">
+<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages">
 
 <table><tr><td align="center" width="55%">
 
