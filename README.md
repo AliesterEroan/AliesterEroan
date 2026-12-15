@@ -39,9 +39,9 @@ the cats run this place. i just feed them commits and they let me stay.
 
 <img src="assets/cat-scene.gif" width="72%" alt="Cozy pixel cat reading by a sunny window">
 
-<img src="assets/cats/sleep.gif" width="110" alt="Pixel cat sleeping">
-
 <img src="dist/github-snake-dark.svg" width="100%" alt="Contribution snake">
+
+<img src="assets/cats/sleep.gif" width="110" alt="Pixel cat sleeping">
 
 <a href="https://github.com/AliesterEroan"><img src="assets/socials/github.svg" width="24" height="24" alt="GitHub"></a> &nbsp;&nbsp;
 <a href="https://x.com/AliesterEroan"><img src="assets/socials/x.svg" width="24" height="24" alt="X / Twitter"></a> &nbsp;&nbsp;
