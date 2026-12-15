@@ -63,6 +63,7 @@ this cat run this place. i just feed him commits and he let me stay.
 <a href="https://discord.com/users/423778703471017995"><img src="assets/socials/discord.svg" width="34" height="34" alt="Discord"></a> &nbsp;&nbsp;
 <a href="https://linkedin.com/in/mohamed-mostfa-benabouda-513a25254"><img src="assets/socials/linkedin.svg" width="34" height="34" alt="LinkedIn"></a> &nbsp;&nbsp;
 <a href="https://instagram.com/saadaoui_mostfa"><img src="assets/socials/instagram.svg" width="34" height="34" alt="Instagram"></a> &nbsp;&nbsp;
+<a href="https://www.facebook.com/MostfaBenabouda"><img src="assets/socials/facebook.svg" width="34" height="34" alt="Facebook"></a> &nbsp;&nbsp;
 <a href="mailto:mostfa.saadaoui@gmail.com"><img src="assets/socials/mail.svg" width="34" height="34" alt="Email"></a>
 
 thanks for stopping by <img src="assets/socials/heart.svg" width="16" style="vertical-align:-3px" alt=""> mind the cats.
