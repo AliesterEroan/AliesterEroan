@@ -1,0 +1,2 @@
+candidate sha256: 3afd9705cf2fd04a (4634 bytes, 73 lines)
+saved before swarm-fix application
