@@ -6,8 +6,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=2000&color=E8A87C&center=true&vCenter=true&repeat=true&width=640&lines=welcome+in+%E2%80%94+tea%27s+on+the+desk;plc+programmer+by+day%2C+night+owl+by+choice;repos+by+the+dozen+%E2%80%94+most+half-finished;ladder+logic+for+factories%2C+python+after+hours;esp32+on+the+bench%2C+raspberry+pi+on+the+shelf;dashboards+that+actually+work;if+it+breaks%2C+pet+the+cat+first%2C+then+debug.)](https://git.io/typing-svg)
 
-![repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAliesterEroan&query=%24.public_repos&label=public%20repos&color=C97B3F&style=flat-square)
-
 <table><tr><td align="center" width="45%">
 
 <img src="assets/cats/sit.gif" height="120" style="width:auto;max-width:100%" alt="Pixel cat sitting">
