@@ -24,27 +24,51 @@ i write ladder logic, function blocks and structured text for real machines, the
 <table border="1" cellspacing="0" cellpadding="10" width="100%">
 <tr><td align="center" colspan="3">
 
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
+
 <font color="#8A5A3B"><b>github stats</b> <img src="assets/cats/stats-cat.png" width="30" style="vertical-align:middle" alt=""></font>
+
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
 
 </td></tr>
 <tr><td align="center" width="50%">
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
 
 <img src="https://github-readme-stats-one-bice.vercel.app/api?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=true&count_private=false" height="150" alt="GitHub Stats">
 
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
 </td><td align="center" colspan="2" width="50%">
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
 
 <img src="https://streak-stats.demolab.com/?user=AliesterEroan&background=FFF6EA&stroke=D9B48A&ring=C97B3F&fire=E8A87C&currStreakNum=4A3220&sideNums=4A3220&currStreakLabel=8A5A3B&sideLabels=8A5A3B&dates=8A5A3B&hide_border=false" height="150" alt="GitHub Streak">
 
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
 </td></tr>
-<tr><td align="center" width="25%">TODO-left</td><td align="center" width="50%">
+<tr><td align="center" width="25%">
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
+
+TODO-left
+
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
+</td><td align="center" width="50%">
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
 
 <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages">
 
-</td><td align="center" width="25%">TODO-right</td></tr>
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
+</td><td align="center" width="25%">
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
+
+TODO-right
+
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
+</td></tr>
 <tr><td align="center" colspan="3">
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="dist/github-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="dist/github-snake.svg"><img src="dist/github-snake.svg" width="100%" alt="Contribution snake"></picture>
 
+<img src="assets/rows/row-cream.png" width="100%" height="12" alt="">
 </td></tr>
 </table>
 
