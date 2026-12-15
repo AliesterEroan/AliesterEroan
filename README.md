@@ -37,8 +37,6 @@ the cats run this place. i just feed them commits and they let me stay.
 
 <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&theme=midnight-purple&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages">
 
-<img src="assets/cat-scene.gif" width="72%" alt="Cozy pixel cat reading by a sunny window">
-
 <img src="dist/github-snake-dark.svg" width="100%" alt="Contribution snake">
 
 <img src="assets/cats/sleep.gif" width="110" alt="Pixel cat sleeping">
@@ -51,5 +49,7 @@ the cats run this place. i just feed them commits and they let me stay.
 <a href="mailto:mostfa.saadaoui@gmail.com"><img src="assets/socials/mail.svg" width="24" height="24" alt="Email"></a>
 
 thanks for stopping by <img src="assets/socials/heart.svg" width="16" style="vertical-align:-3px" alt=""> mind the cats.
+
+<img src="assets/cat-scene.gif" width="72%" alt="Cozy pixel cat reading by a sunny window">
 
 </div>
