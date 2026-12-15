@@ -22,28 +22,35 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 
 <table border="1" cellspacing="0" cellpadding="10" width="100%">
-<tr><td align="center" colspan="3">
-<img src="assets/rows/stats-title.png" width="420" alt="github stats">
+<tr><td align="center" colspan="4">
+
+<img src="assets/rows/stats-title.png" width="100%" alt="github stats">
 
 </td></tr>
-<tr><td align="center" width="33%">
-<img src="https://github-readme-stats-one-bice.vercel.app/api?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=true&count_private=false" height="150" alt="GitHub Stats">
+<tr><td align="center" colspan="2" width="50%">
 
-</td><td align="center" colspan="2" width="67%">
-<img src="https://streak-stats.demolab.com/?user=AliesterEroan&background=FFF6EA&stroke=D9B48A&ring=C97B3F&fire=E8A87C&currStreakNum=4A3220&sideNums=4A3220&currStreakLabel=8A5A3B&sideLabels=8A5A3B&dates=8A5A3B&hide_border=false" height="150" alt="GitHub Streak">
+<img src="https://github-readme-stats-one-bice.vercel.app/api?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=true&count_private=false" width="100%" alt="GitHub Stats">
+
+</td><td align="center" colspan="2" width="50%">
+
+<img src="https://streak-stats.demolab.com/?user=AliesterEroan&background=FFF6EA&stroke=D9B48A&ring=C97B3F&fire=E8A87C&currStreakNum=4A3220&sideNums=4A3220&currStreakLabel=8A5A3B&sideLabels=8A5A3B&dates=8A5A3B&hide_border=false" width="100%" alt="GitHub Streak">
 
 </td></tr>
 <tr><td align="center" width="25%">
+
 <img src="assets/scenes/train.gif" width="100%" alt="Animated pixel train station in the rain">
 
-</td><td align="center" width="50%">
-<div align="center"><img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=false&count_private=false&layout=compact&card_width=300" alt="Top Languages"></div>
+</td><td align="center" colspan="2" width="50%">
+
+<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=false&count_private=false&layout=compact" width="100%" alt="Top Languages">
 
 </td><td align="center" width="25%">
+
 <img src="assets/scenes/sunset.gif" width="100%" alt="Animated pixel sunset rooftop">
 
 </td></tr>
-<tr><td align="center" colspan="3">
+<tr><td align="center" colspan="4">
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="dist/github-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="dist/github-snake.svg"><img src="dist/github-snake.svg" width="100%" alt="Contribution snake"></picture>
 
 </td></tr>
