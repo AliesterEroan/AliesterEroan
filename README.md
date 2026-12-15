@@ -23,25 +23,17 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 <table border="1" cellspacing="0" cellpadding="0" width="100%">
 <tr><td align="center" colspan="4">
-<img src="assets/rows/row-cream.png" width="100%" height="14" alt="">
-<img src="assets/rows/stats-title.png" width="100%" alt="github stats">
-<img src="assets/rows/row-cream.png" width="100%" height="14" alt="">
+<img src="assets/rows/stats-title.png" width="62%" alt="github stats">
 </td></tr>
 <tr><td align="center" colspan="2" width="50%">
-<img src="assets/rows/row-cream.png" width="100%" height="14" alt="">
 <img src="https://github-readme-stats-one-bice.vercel.app/api?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=true&count_private=false" width="100%" alt="GitHub Stats">
-<img src="assets/rows/row-cream.png" width="100%" height="14" alt="">
 </td><td align="center" colspan="2" width="50%">
-<img src="assets/rows/row-cream.png" width="100%" height="14" alt="">
 <img src="https://streak-stats.demolab.com/?user=AliesterEroan&background=FFF6EA&stroke=D9B48A&ring=C97B3F&fire=E8A87C&currStreakNum=4A3220&sideNums=4A3220&currStreakLabel=8A5A3B&sideLabels=8A5A3B&dates=8A5A3B&hide_border=false" width="100%" alt="GitHub Streak">
-<img src="assets/rows/row-cream.png" width="100%" height="14" alt="">
 </td></tr>
 <tr><td align="center" width="25%">
 <img src="assets/scenes/train.gif" width="100%" alt="Animated pixel train station in the rain">
 </td><td align="center" colspan="2" width="50%">
-<img src="assets/rows/row-cream.png" width="100%" height="14" alt="">
 <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=false&count_private=false&layout=compact" width="100%" alt="Top Languages">
-<img src="assets/rows/row-cream.png" width="100%" height="14" alt="">
 </td><td align="center" width="25%">
 <img src="assets/scenes/sunset.gif" width="100%" alt="Animated pixel sunset rooftop">
 </td></tr>
