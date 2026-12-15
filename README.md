@@ -4,8 +4,6 @@
 
 <img src="assets/banner.gif" width="100%" alt="AliesterEroan - cozy pixel cat room banner">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=2000&color=E8A87C&center=true&vCenter=true&repeat=true&width=640&lines=welcome+in+%E2%80%94+tea%27s+on+the+desk;plc+programmer+by+day%2C+night+owl+by+choice;57+repos+deep+%E2%80%94+most+half-finished;ladder+logic+for+factories%2C+python+after+hours;esp32+on+the+bench%2C+raspberry+pi+on+the+shelf;dashboards+that+actually+work;if+it+breaks%2C+pet+the+cat+first%2C+then+debug.)](https://git.io/typing-svg)
-
 <table><tr><td align="center" width="45%">
 
 <img src="assets/cats/sit.gif" width="120" alt="Pixel cat sitting">
@@ -19,6 +17,14 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 </td></tr></table>
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=2000&color=E8A87C&center=true&vCenter=true&repeat=true&width=640&lines=welcome+in+%E2%80%94+tea%27s+on+the+desk;plc+programmer+by+day%2C+night+owl+by+choice;57+repos+deep+%E2%80%94+most+half-finished;ladder+logic+for+factories%2C+python+after+hours;esp32+on+the+bench%2C+raspberry+pi+on+the+shelf;dashboards+that+actually+work;if+it+breaks%2C+pet+the+cat+first%2C+then+debug.)](https://git.io/typing-svg)
+
+### github stats <img src="assets/cats/stats-cat.png" width="30" style="vertical-align:middle" alt="">
+
+<img src="https://github-readme-stats-one-bice.vercel.app/api?username=AliesterEroan&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=false" height="150" alt="GitHub Stats"> <img src="https://streak-stats.demolab.com/?user=AliesterEroan&theme=midnight-purple&hide_border=false" height="150" alt="GitHub Streak">
+
+<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&theme=midnight-purple&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages">
+
 <table><tr><td align="center" width="55%">
 
 <img src="assets/scenes/autumn.gif" width="100%" alt="Pixel-art autumn street">
@@ -30,12 +36,6 @@ the cats run this place. i just feed them commits and they let me stay.
 <img src="assets/cats/walk.gif" width="140" alt="Pixel cat walking">
 
 </td></tr></table>
-
-### github stats <img src="assets/cats/stats-cat.png" width="30" style="vertical-align:middle" alt="">
-
-<img src="https://github-readme-stats-one-bice.vercel.app/api?username=AliesterEroan&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=false" height="150" alt="GitHub Stats"> <img src="https://streak-stats.demolab.com/?user=AliesterEroan&theme=midnight-purple&hide_border=false" height="150" alt="GitHub Streak">
-
-<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&theme=midnight-purple&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages">
 
 <img src="dist/github-snake-dark.svg" width="100%" alt="Contribution snake">
 
@@ -50,6 +50,6 @@ the cats run this place. i just feed them commits and they let me stay.
 
 thanks for stopping by <img src="assets/socials/heart.svg" width="16" style="vertical-align:-3px" alt=""> mind the cats.
 
-<img src="assets/cat-scene.gif" width="72%" alt="Cozy pixel cat reading by a sunny window">
+<img src="assets/cat-scene.gif" width="100%" alt="Cozy pixel cat reading by a sunny window">
 
 </div>
