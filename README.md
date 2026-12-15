@@ -1,10 +1,10 @@
 <div align="center">
 
-# hey there — welcome in
+# hey there <img src="assets/cats/walk.gif" width="34" align="left" alt=""> welcome in, make yourself at home
 
-## AliesterEroan
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&fontSize=52&fontColor=fff&text=AliesterEroan&fontAlignY=38&desc=plc%20programmer%20by%20day%2C%20cat%20staff%20manager%20by%20night&descAlignY=62&descAlign=50&animation=twinkling" width="100%" alt="AliesterEroan banner">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=2200&color=A78BFA&center=true&vCenter=true&repeat=true&width=620&lines=plc+programmer+by+day%2C+game+modder+by+night;61+repos+deep+-+about+40+locked+away;esp32+enjoyer+-+raspberry+pi+enthusiast;built+a+desktop+pet+so+the+real+ones+judge+me+less)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=2000&color=F9A8D4&center=true&vCenter=true&repeat=true&width=640&lines=hey%2C+i%27m+aliester+%E2%80%94+welcome+to+my+corner+of+the+internet;plc+programmer+by+day%2C+game+modder+by+night;57+repos+deep+%E2%80%94+about+36+of+them+locked+away;esp32+enjoyer+%E2%80%94+raspberry+pi+enthusiast;ladder+logic%2C+function+blocks%2C+structured+text+%E2%80%94+yes%2C+all+three;machines+that+talk%2C+dashboards+that+glance%2C+ML+that+predicts;if+it+blinks%2C+beeps+or+moves+%E2%80%94+i+probably+built+it;powered+by+quiet+hours+and+stubborn+ideas;built+a+desktop+pet+so+the+real+ones+judge+me+less)](https://git.io/typing-svg)
 
 <table><tr><td align="center" width="55%">
 
@@ -14,9 +14,7 @@
 
 <img src="assets/cats/walk.gif" width="140" alt="Pixel cat walking">
 
-one walks, one watches your cursor,
-one naps, and one is boopable.
-that is the whole staff.
+the cats run this place. i just feed them commits and they let me stay.
 
 <img src="assets/cats/stretch.gif" width="110" alt="Pixel cat stretching">
 <img src="assets/cats/sleep.gif" width="110" alt="Pixel cat sleeping">
@@ -27,7 +25,8 @@ that is the whole staff.
 
 <img src="assets/cats/sit.gif" width="110" alt="Pixel cat sitting">
 
-i am **Aliester** — PLC programmer from Tunisia. i write ladder logic, function blocks and structured text for real machines, then spend my nights on tiny boards, factory dashboards, machine learning, game mods and little apps nobody asked for.
+i am Aliester, a PLC programmer from Tunisia.
+i write ladder logic, function blocks and structured text for real machines, then spend my nights on tiny boards, factory dashboards, machine learning, game mods and little apps nobody asked for.
 
 </td><td align="center" width="55%">
 
@@ -50,6 +49,6 @@ i am **Aliester** — PLC programmer from Tunisia. i write ladder logic, functio
 <a href="https://instagram.com/saadaoui_mostfa"><img src="assets/socials/instagram.svg" width="24" height="24" alt="Instagram"></a>
 <a href="mailto:mostfa.saadaoui@gmail.com"><img src="assets/socials/mail.svg" width="24" height="24" alt="Email"></a>
 
-thanks for stopping by — mind the cats.
+thanks for stopping by <img src="assets/socials/heart.svg" width="18" align="center" alt=""> mind the cats.
 
 </div>
