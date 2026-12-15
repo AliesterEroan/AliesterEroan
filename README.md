@@ -23,7 +23,7 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 <table border="1" cellspacing="0" cellpadding="10" width="100%">
 <tr><td align="center" colspan="3">
-<font color="#8A5A3B"><b>github stats</b> <img src="assets/cats/stats-cat.png" width="30" style="vertical-align:middle" alt=""></font>
+<img src="assets/rows/stats-title.png" width="420" alt="github stats">
 
 </td></tr>
 <tr><td align="center" width="50%">
@@ -34,13 +34,13 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 </td></tr>
 <tr><td align="center" width="25%">
-TODO-left
+<img src="assets/scenes/train.gif" width="100%" alt="Animated pixel train station in the rain">
 
 </td><td align="center" width="50%">
 <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&bg_color=FFF6EA&title_color=8A5A3B&text_color=4A3220&icon_color=C97B3F&border_color=D9B48A&hide_border=false&include_all_commits=false&count_private=false&layout=compact&card_width=380" alt="Top Languages">
 
 </td><td align="center" width="25%">
-TODO-right
+<img src="assets/scenes/sunset.gif" width="100%" alt="Animated pixel sunset rooftop">
 
 </td></tr>
 <tr><td align="center" colspan="3">
