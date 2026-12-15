@@ -12,17 +12,20 @@
 
 </td><td align="center" width="45%">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="dist/pet.svg"><source media="(prefers-color-scheme: light)" srcset="dist/pet-light.svg"><img alt="my github pet cat" src="dist/pet.svg" width="100%"></picture>
+<img src="assets/cats/walk.gif" width="140" alt="Pixel cat walking">
 
 the cats run this place. i just feed them commits and they let me stay.
 
 <img src="assets/cats/watch.gif" width="120" alt="Pixel cat watching">
+<img src="assets/cats/sleep.gif" width="120" alt="Pixel cat sleeping">
 
 </td></tr></table>
 
 <table><tr><td align="center" width="45%">
 
-<img src="dist/pet-badge.svg" width="200" alt="GitHub pet badge">
+<picture><source media="(prefers-color-scheme: dark)" srcset="dist/pet-badge.svg"><source media="(prefers-color-scheme: light)" srcset="dist/pet-badge.svg"><img alt="my github pet badge" src="dist/pet-badge.svg" width="200"></picture>
+
+<img src="assets/cats/sit.gif" width="120" alt="Pixel cat sitting">
 
 i am Aliester, a PLC programmer from Tunisia.<br>
 i write ladder logic, function blocks and structured text for real machines, then spend my nights on tiny boards, factory dashboards, machine learning, game mods and little apps nobody asked for.
@@ -38,6 +41,8 @@ i write ladder logic, function blocks and structured text for real machines, the
 <img src="https://github-readme-stats-one-bice.vercel.app/api?username=AliesterEroan&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=false" height="150" alt="GitHub Stats"> <img src="https://streak-stats.demolab.com/?user=AliesterEroan&theme=midnight-purple&hide_border=false" height="150" alt="GitHub Streak">
 
 <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=AliesterEroan&theme=midnight-purple&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="dist/pet.svg"><source media="(prefers-color-scheme: light)" srcset="dist/pet-light.svg"><img alt="my github pet cat" src="dist/pet.svg" width="100%"></picture>
 
 <img src="dist/github-snake-dark.svg" width="100%" alt="Contribution snake">
 
