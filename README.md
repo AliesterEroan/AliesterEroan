@@ -1,6 +1,6 @@
 <div align="center">
 
-# hey there <img src="assets/cats/paw.svg" width="30" style="vertical-align:-4px" alt=""> welcome in, make yourself at home
+# hey there <img src="assets/cats/paw.svg" width="30" style="vertical-align:-4px" alt=""> welcome in, make yourself at home <img src="assets/cats/sleep-head.png" width="36" style="vertical-align:middle" alt="">
 
 <img src="assets/banner.gif" width="100%" alt="AliesterEroan - cozy pixel cat room banner">
 
@@ -63,7 +63,7 @@ i write ladder logic, function blocks and structured text for real machines, the
 
 </td><td align="center" width="45%">
 
-the cats run this place. i just feed them commits and they let me stay.
+this cat run this place. i just feed him commits and he let me stay.
 
 <img src="assets/cats/walk.gif" height="140" style="width:auto;max-width:100%" alt="Pixel cat walking">
 
