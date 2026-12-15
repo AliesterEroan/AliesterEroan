@@ -1,7 +1,5 @@
 <div align="center">
 
-<table bgcolor="#FFF6EA" width="100%"><tr><td align="center">
-
 # hey there <img src="assets/cats/paw.svg" width="30" style="vertical-align:-4px" alt=""> welcome in, make yourself at home
 
 <img src="assets/banner.gif" width="100%" alt="AliesterEroan - cozy pixel cat room banner">
@@ -65,6 +63,5 @@ thanks for stopping by <img src="assets/socials/heart.svg" width="16" style="ver
 
 <img src="assets/cat-scene.gif" width="100%" alt="Cozy pixel cat reading by a sunny window">
 
-</td></tr></table>
 
 </div>
