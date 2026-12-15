@@ -59,6 +59,7 @@ this cat run this place. i just feed him commits and he let me stay.
 
 <a href="https://github.com/AliesterEroan"><img src="assets/socials/github.svg" width="34" height="34" alt="GitHub"></a> &nbsp;&nbsp;
 <a href="https://x.com/AliesterEroan"><img src="assets/socials/x.svg" width="34" height="34" alt="X / Twitter"></a> &nbsp;&nbsp;
+<a href="https://x.com/AliesterShun"><img src="assets/socials/x.svg" width="34" height="34" alt="X / Twitter (second account)"></a> &nbsp;&nbsp;
 <a href="https://discord.com/users/423778703471017995"><img src="assets/socials/discord.svg" width="34" height="34" alt="Discord"></a> &nbsp;&nbsp;
 <a href="https://linkedin.com/in/mohamed-mostfa-benabouda-513a25254"><img src="assets/socials/linkedin.svg" width="34" height="34" alt="LinkedIn"></a> &nbsp;&nbsp;
 <a href="https://instagram.com/saadaoui_mostfa"><img src="assets/socials/instagram.svg" width="34" height="34" alt="Instagram"></a> &nbsp;&nbsp;
