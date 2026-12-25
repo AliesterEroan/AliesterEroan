@@ -323,7 +323,7 @@
 <g><title>2026-11-05: 0 contributions</title><polygon points="583,276 591,280 591,282 583,278" fill="#929395"/><polygon points="599,276 591,280 591,282 599,278" fill="#636465"/><polygon points="591,272 599,276 591,280 583,276" fill="#ebedf0"/></g>
 <g><title>2026-11-06: 33 contributions</title><polygon points="575,248 583,252 583,286 575,282" fill="#144423"/><polygon points="591,248 583,252 583,286 591,282" fill="#0e2e18"/><polygon points="583,244 591,248 583,252 575,248" fill="#216e39"/></g>
 <g><title>2026-11-07: 1 contributions</title><polygon points="567,279.6 575,283.6 575,290 567,286" fill="#609068"/><polygon points="583,279.6 575,283.6 575,290 583,286" fill="#416247"/><polygon points="575,275.6 583,279.6 575,283.6 567,279.6" fill="#9be9a8"/></g>
-<g><title>2026-11-08: 56 contributions</title><polygon points="623,232 631,236 631,270 623,266" fill="#144423"/><polygon points="639,232 631,236 631,270 639,266" fill="#0e2e18"/><polygon points="631,228 639,232 631,236 623,232" fill="#216e39"/></g>
+<g><title>2026-11-08: 55 contributions</title><polygon points="623,232 631,236 631,270 623,266" fill="#144423"/><polygon points="639,232 631,236 631,270 639,266" fill="#0e2e18"/><polygon points="631,228 639,232 631,236 623,232" fill="#216e39"/></g>
 <g><title>2026-11-09: 0 contributions</title><polygon points="615,268 623,272 623,274 615,270" fill="#929395"/><polygon points="631,268 623,272 623,274 631,270" fill="#636465"/><polygon points="623,264 631,268 623,272 615,268" fill="#ebedf0"/></g>
 <g><title>2026-11-10: 7 contributions</title><polygon points="607,253.2 615,257.2 615,278 607,274" fill="#1e6430"/><polygon points="623,253.2 615,257.2 615,278 623,274" fill="#144421"/><polygon points="615,249.2 623,253.2 615,257.2 607,253.2" fill="#30a14e"/></g>
 <g><title>2026-11-11: 0 contributions</title><polygon points="599,276 607,280 607,282 599,278" fill="#929395"/><polygon points="615,276 607,280 607,282 615,278" fill="#636465"/><polygon points="607,272 615,276 607,280 599,276" fill="#ebedf0"/></g>
@@ -370,7 +370,7 @@
 <g><title>2026-12-22: 0 contributions</title><polygon points="655,296 663,300 663,302 655,298" fill="#929395"/><polygon points="671,296 663,300 663,302 671,298" fill="#636465"/><polygon points="663,292 671,296 663,300 655,296" fill="#ebedf0"/></g>
 <g><title>2026-12-23: 1 contributions</title><polygon points="647,295.6 655,299.6 655,306 647,302" fill="#609068"/><polygon points="663,295.6 655,299.6 655,306 663,302" fill="#416247"/><polygon points="655,291.6 663,295.6 655,299.6 647,295.6" fill="#9be9a8"/></g>
 <g><title>2026-12-24: 10 contributions</title><polygon points="639,278 647,282 647,310 639,306" fill="#144423"/><polygon points="655,278 647,282 647,310 655,306" fill="#0e2e18"/><polygon points="647,274 655,278 647,282 639,278" fill="#216e39"/></g>
-<g><title>2026-12-25: 0 contributions</title><polygon points="631,308 639,312 639,314 631,310" fill="#929395"/><polygon points="647,308 639,312 639,314 647,310" fill="#636465"/><polygon points="639,304 647,308 639,312 631,308" fill="#ebedf0"/></g>
+<g><title>2026-12-25: 2 contributions</title><polygon points="631,301.2 639,305.2 639,314 631,310" fill="#609068"/><polygon points="647,301.2 639,305.2 639,314 647,310" fill="#416247"/><polygon points="639,297.2 647,301.2 639,305.2 631,301.2" fill="#9be9a8"/></g>
 <g><title>no data</title><polygon points="623,312 631,316 631,318 623,314" fill="#929395"/><polygon points="639,312 631,316 631,318 639,314" fill="#636465"/><polygon points="631,308 639,312 631,316 623,312" fill="#ebedf0"/></g>
 <text x="215" y="132" font-family="monospace" font-size="10" fill="#57606a">jan</text>
 <text x="255" y="152" font-family="monospace" font-size="10" fill="#57606a">feb</text>
@@ -432,5 +432,5 @@
 <g><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.96;1" calcMode="discrete" dur="4s" repeatCount="indefinite"/><rect x="10" y="10" width="2" height="2" fill="#0969da"/><rect x="20" y="10" width="2" height="2" fill="#0969da"/></g>
 <g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.96;1" calcMode="discrete" dur="4s" repeatCount="indefinite"/><rect x="10" y="10" width="4" height="2" fill="#ffffff"/><rect x="20" y="10" width="4" height="2" fill="#ffffff"/></g>
 </g></g>
-<text x="16" y="334" font-family="monospace" font-size="12" fill="#57606a">state: grumpy - grumpy - bowl empty for 9d · 903 contributions this year · regenerated every 6h · github-pet by prsdx</text>
+<text x="16" y="334" font-family="monospace" font-size="12" fill="#57606a">state: grumpy - grumpy - bowl empty for 10d · 904 contributions this year · regenerated every 6h · github-pet by prsdx</text>
 </svg>
